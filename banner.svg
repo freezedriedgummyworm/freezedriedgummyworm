@@ -1,1 +1,270 @@
+```svg
+<svg viewBox="0 0 1200 320" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD6E7" />
+      <stop offset="20%" stop-color="#FFE5C4" />
+      <stop offset="44%" stop-color="#FFF8C2" />
+      <stop offset="68%" stop-color="#CCF7E6" />
+      <stop offset="86%" stop-color="#D2ECFF" />
+      <stop offset="100%" stop-color="#E8DAFF" />
+    </linearGradient>
 
+    <linearGradient id="wormCandy1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9EBB" />
+      <stop offset="30%" stop-color="#FFC4A3" />
+      <stop offset="62%" stop-color="#FFF2A6" />
+      <stop offset="100%" stop-color="#DFC2FF" />
+    </linearGradient>
+
+    <linearGradient id="wormCandy2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A5E6CE" />
+      <stop offset="35%" stop-color="#B8DEFF" />
+      <stop offset="70%" stop-color="#E2C2FF" />
+      <stop offset="100%" stop-color="#FFB3C6" />
+    </linearGradient>
+
+    <linearGradient id="wormCandy3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD4A3" />
+      <stop offset="50%" stop-color="#FAFFAD" />
+      <stop offset="100%" stop-color="#C4FFBD" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5D93" />
+      <stop offset="24%" stop-color="#FF965A" />
+      <stop offset="50%" stop-color="#9A6FD6" />
+      <stop offset="76%" stop-color="#45A2E5" />
+      <stop offset="100%" stop-color="#2FB3A2" />
+    </linearGradient>
+
+    <linearGradient id="titleSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="pastelDots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="2.2" fill="#FFFFFF" opacity="0.6" />
+      <circle cx="24" cy="22" r="1.7" fill="#FF9EBB" opacity="0.28" />
+      <circle cx="26" cy="7" r="1.5" fill="#A8E6CF" opacity="0.34" />
+      <circle cx="10" cy="26" r="1.3" fill="#B8DEFF" opacity="0.35" />
+    </pattern>
+
+    <filter id="wormShadow" x="-25%" y="-30%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="5" flood-color="#5B466B" flood-opacity="0.24" />
+    </filter>
+
+    <style>
+      .title-shadow {
+        font-family: "Arial Black", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 62px;
+        letter-spacing: -1.5px;
+        fill: #E8D5FF;
+        stroke: #FFFFFF;
+        stroke-width: 10px;
+        paint-order: stroke fill;
+      }
+      .title {
+        font-family: "Arial Black", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 62px;
+        letter-spacing: -1.5px;
+        fill: url(#titleGrad);
+        stroke: #FFFFFF;
+        stroke-width: 12px;
+        paint-order: stroke fill;
+      }
+      .title-gloss {
+        font-family: "Arial Black", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 62px;
+        letter-spacing: -1.5px;
+        fill: url(#titleSheen);
+        pointer-events: none;
+      }
+
+      .crawl-right-top { animation: crawlRightTop 11s linear infinite; }
+      .crawl-left-bottom { animation: crawlLeftBottom 13s linear infinite -3.5s; }
+      .crawl-right-mid { animation: crawlRightMid 9.5s linear infinite -6s; }
+
+      .inch { animation: inchSquish 0.95s ease-in-out infinite alternate; transform-origin: center; }
+      .blink { animation: eyeBlink 3.6s ease-in-out infinite; transform-origin: center; }
+
+      .sugar-drift { animation: sugarDrift 5.2s linear infinite; }
+      .candy-bob { animation: candyBob 4s ease-in-out infinite; transform-origin: center; }
+      .star-twinkle { animation: starTwinkle 2s ease-in-out infinite; transform-origin: center; }
+
+      @keyframes crawlRightTop {
+        0% { transform: translate(-280px, 0px); }
+        25% { transform: translate(140px, -12px); }
+        50% { transform: translate(540px, 10px); }
+        75% { transform: translate(940px, -10px); }
+        100% { transform: translate(1340px, 4px); }
+      }
+      @keyframes crawlLeftBottom {
+        0% { transform: translate(1340px, 0px); }
+        25% { transform: translate(920px, 12px); }
+        50% { transform: translate(520px, -10px); }
+        75% { transform: translate(120px, 12px); }
+        100% { transform: translate(-300px, -4px); }
+      }
+      @keyframes crawlRightMid {
+        0% { transform: translate(-260px, 0px); }
+        50% { transform: translate(540px, -14px); }
+        100% { transform: translate(1340px, 6px); }
+      }
+      @keyframes inchSquish {
+        0% { transform: scaleX(0.93) scaleY(1.06); }
+        100% { transform: scaleX(1.07) scaleY(0.94); }
+      }
+      @keyframes eyeBlink {
+        0%, 92%, 100% { transform: scaleY(1); }
+        96% { transform: scaleY(0.12); }
+      }
+      @keyframes sugarDrift {
+        0% { transform: translateY(28px) rotate(0deg); opacity: 0; }
+        20% { opacity: 0.95; }
+        80% { opacity: 0.95; }
+        100% { transform: translateY(-42px) rotate(210deg); opacity: 0; }
+      }
+      @keyframes candyBob {
+        0%, 100% { transform: translateY(0px) rotate(-4deg); }
+        50% { transform: translateY(-8px) rotate(5deg); }
+      }
+      @keyframes starTwinkle {
+        0%, 100% { transform: scale(0.75) rotate(0deg); opacity: 0.55; }
+        50% { transform: scale(1.25) rotate(18deg); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="320" fill="url(#bg)" />
+  <rect x="0" y="0" width="1200" height="320" fill="url(#pastelDots)" />
+
+  <g fill="#FFFFFF" opacity="0.65">
+    <path d="M0 32 Q45 0 95 28 Q145 0 200 30 Q260 2 315 32 Q370 4 430 30 Q490 0 550 32 Q610 4 670 30 Q730 0 790 32 Q850 4 910 30 Q970 0 1030 32 Q1090 4 1150 30 L1200 24 L1200 0 L0 0 Z" />
+    <path d="M0 288 Q55 256 115 290 Q175 256 235 288 Q295 258 355 290 Q415 256 475 288 Q535 258 595 290 Q655 256 715 288 Q775 258 835 290 Q895 256 955 288 Q1015 258 1075 290 Q1135 258 1200 288 L1200 320 L0 320 Z" />
+  </g>
+
+  <g opacity="0.8">
+    <rect x="85" y="12" width="12" height="4.5" rx="2" fill="#FF9EBB" transform="rotate(20 85 12)" />
+    <rect x="275" y="10" width="12" height="4.5" rx="2" fill="#B8DEFF" transform="rotate(-18 275 10)" />
+    <rect x="520" y="13" width="12" height="4.5" rx="2" fill="#FFD4A3" transform="rotate(14 520 13)" />
+    <rect x="840" y="10" width="12" height="4.5" rx="2" fill="#C4FFBD" transform="rotate(-24 840 10)" />
+    <rect x="1080" y="12" width="12" height="4.5" rx="2" fill="#E2C2FF" transform="rotate(16 1080 12)" />
+    <rect x="160" y="300" width="12" height="4.5" rx="2" fill="#E2C2FF" transform="rotate(-15 160 300)" />
+    <rect x="460" y="302" width="12" height="4.5" rx="2" fill="#FF9EBB" transform="rotate(22 460 302)" />
+    <rect x="740" y="299" width="12" height="4.5" rx="2" fill="#B8DEFF" transform="rotate(-19 740 299)" />
+    <rect x="1020" y="301" width="12" height="4.5" rx="2" fill="#FFD4A3" transform="rotate(15 1020 301)" />
+  </g>
+
+  <g opacity="0.18" fill="#FFFFFF">
+    <polygon points="90,0 140,0 40,320 -10,320" />
+    <polygon points="410,0 455,0 355,320 310,320" />
+    <polygon points="750,0 795,0 695,320 650,320" />
+    <polygon points="1070,0 1120,0 1020,320 970,320" />
+  </g>
+
+  <g class="candy-bob">
+    <line x1="138" y1="158" x2="138" y2="194" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+    <circle cx="138" cy="148" r="14" fill="#FFD4A3" stroke="#FFFFFF" stroke-width="3" />
+    <circle cx="138" cy="148" r="7" fill="#FF9EBB" opacity="0.8" />
+  </g>
+  <g class="candy-bob" style="animation-delay:1.5s">
+    <line x1="1068" y1="136" x2="1068" y2="170" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+    <circle cx="1068" cy="126" r="13" fill="#B8DEFF" stroke="#FFFFFF" stroke-width="3" />
+    <circle cx="1068" cy="126" r="6.5" fill="#E2C2FF" opacity="0.85" />
+  </g>
+
+  <g class="sugar-drift">
+    <rect x="210" y="210" width="18" height="7" rx="3.5" fill="#FF9EBB" stroke="#FFFFFF" stroke-width="2" transform="rotate(-24 210 210)" />
+    <circle cx="430" cy="90" r="6.5" fill="#FFD6A5" stroke="#FFFFFF" stroke-width="2" />
+    <circle cx="445" cy="108" r="2.5" fill="#FFFFFF" />
+    <rect x="760" y="235" width="18" height="7" rx="3.5" fill="#BDE0FE" stroke="#FFFFFF" stroke-width="2" transform="rotate(22 760 235)" />
+    <circle cx="990" cy="105" r="7" fill="#CAFFBF" stroke="#FFFFFF" stroke-width="2" />
+    <rect x="560" y="245" width="15" height="6" rx="3" fill="#E2C2FF" stroke="#FFFFFF" stroke-width="1.8" transform="rotate(-14 560 245)" />
+  </g>
+
+  <g class="star-twinkle" fill="#FFF3B0" stroke="#FFFFFF" stroke-width="2.2">
+    <path d="M175 72 L181 86 L195 92 L181 98 L175 112 L169 98 L155 92 L169 86 Z" />
+  </g>
+  <g class="star-twinkle" fill="#E2C2FF" stroke="#FFFFFF" stroke-width="2.2" style="animation-delay:0.8s">
+    <path d="M1025 205 L1030 218 L1043 223 L1030 228 L1025 241 L1020 228 L1007 223 L1020 218 Z" />
+  </g>
+  <g class="star-twinkle" fill="#A8E6CF" stroke="#FFFFFF" stroke-width="2" style="animation-delay:1.3s">
+    <path d="M335 58 L339 67 L348 71 L339 75 L335 84 L331 75 L322 71 L331 67 Z" />
+  </g>
+
+  <g class="crawl-right-top">
+    <g class="inch" filter="url(#wormShadow)">
+      <path d="M0 68 C 32 30, 64 102, 100 64 C 132 30, 162 98, 194 60" fill="none" stroke="#FFFFFF" stroke-width="50" stroke-linecap="round" />
+      <path d="M0 68 C 32 30, 64 102, 100 64 C 132 30, 162 98, 194 60" fill="none" stroke="url(#wormCandy1)" stroke-width="39" stroke-linecap="round" />
+      <path d="M36 48 L41 78 M68 78 L73 48 M104 46 L109 78 M136 78 L141 48 M168 48 L173 74" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.86" />
+      <path d="M52 56 L62 66 M116 54 L126 68" stroke="#FFFFFF" stroke-width="2" opacity="0.65" />
+      <circle cx="28" cy="64" r="2.2" fill="#FFFFFF" opacity="0.85" />
+      <circle cx="88" cy="58" r="2.2" fill="#FFFFFF" opacity="0.85" />
+      <circle cx="154" cy="58" r="2.2" fill="#FFFFFF" opacity="0.85" />
+      <polygon points="184,38 174,31 174,45" fill="#FF9EBB" stroke="#FFFFFF" stroke-width="2" />
+      <polygon points="196,38 206,31 206,45" fill="#FF9EBB" stroke="#FFFFFF" stroke-width="2" />
+      <circle cx="190" cy="38" r="4" fill="#FFF3B0" stroke="#FFFFFF" stroke-width="1.8" />
+      <ellipse cx="66" cy="90" rx="8" ry="4.5" fill="#FFD6E7" stroke="#FFFFFF" stroke-width="2.2" />
+      <ellipse cx="134" cy="88" rx="8" ry="4.5" fill="#FFF3B0" stroke="#FFFFFF" stroke-width="2.2" />
+      <g class="blink">
+        <circle cx="195" cy="55" r="4.8" fill="#4A3B5C" />
+        <circle cx="193.3" cy="53.2" r="1.8" fill="#FFFFFF" />
+        <circle cx="196.7" cy="57" r="0.9" fill="#FFFFFF" />
+      </g>
+      <ellipse cx="186" cy="65" rx="6" ry="3.2" fill="#FF7AA2" opacity="0.72" />
+      <path d="M200 64 Q205 71 210 64" fill="none" stroke="#4A3B5C" stroke-width="2.9" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <g class="crawl-left-bottom">
+    <g class="inch" filter="url(#wormShadow)">
+      <path d="M0 248 C 36 210, 72 284, 110 244 C 145 208, 180 280, 214 246" fill="none" stroke="#FFFFFF" stroke-width="52" stroke-linecap="round" />
+      <path d="M0 248 C 36 210, 72 284, 110 244 C 145 208, 180 280, 214 246" fill="none" stroke="url(#wormCandy2)" stroke-width="41" stroke-linecap="round" />
+      <path d="M38 228 L43 260 M72 260 L77 228 M112 226 L117 260 M148 260 L153 228 M182 228 L187 256" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" opacity="0.88" />
+      <path d="M56 236 L68 250 M126 236 L138 252" stroke="#FFFFFF" stroke-width="2.2" opacity="0.65" />
+      <circle cx="92" cy="252" r="2.3" fill="#FFFFFF" opacity="0.85" />
+      <circle cx="168" cy="250" r="2.3" fill="#FFFFFF" opacity="0.85" />
+      <polygon points="4,224 -6,217 -6,231" fill="#B8DEFF" stroke="#FFFFFF" stroke-width="2" />
+      <polygon points="16,224 26,217 26,231" fill="#B8DEFF" stroke="#FFFFFF" stroke-width="2" />
+      <circle cx="10" cy="224" r="4" fill="#E2C2FF" stroke="#FFFFFF" stroke-width="1.8" />
+      <ellipse cx="74" cy="272" rx="8.5" ry="4.8" fill="#BDE0FE" stroke="#FFFFFF" stroke-width="2.2" />
+      <ellipse cx="148" cy="270" rx="8.5" ry="4.8" fill="#E2C2FF" stroke="#FFFFFF" stroke-width="2.2" />
+      <g class="blink">
+        <circle cx="-4" cy="242" r="4.8" fill="#4A3B5C" />
+        <circle cx="-5.7" cy="240.2" r="1.8" fill="#FFFFFF" />
+        <circle cx="-2.3" cy="244" r="0.9" fill="#FFFFFF" />
+      </g>
+      <ellipse cx="5" cy="252" rx="6" ry="3.2" fill="#FF9EBB" opacity="0.72" />
+      <path d="M-13 251 Q-7 258 -2 251" fill="none" stroke="#4A3B5C" stroke-width="2.9" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <g class="crawl-right-mid" opacity="0.92">
+    <g class="inch">
+      <path d="M0 158 C 28 134, 56 182, 86 156 C 114 132, 142 180, 168 154" fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round" />
+      <path d="M0 158 C 28 134, 56 182, 86 156 C 114 132, 142 180, 168 154" fill="none" stroke="url(#wormCandy3)" stroke-width="28" stroke-linecap="round" />
+      <path d="M42 144 L46 168 M92 144 L96 168 M136 144 L140 166" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.85" />
+      <circle cx="64" cy="158" r="2" fill="#FFFFFF" opacity="0.85" />
+      <circle cx="114" cy="154" r="2" fill="#FFFFFF" opacity="0.85" />
+      <circle cx="171" cy="149" r="3.8" fill="#4A3B5C" />
+      <circle cx="169.8" cy="147.6" r="1.4" fill="#FFFFFF" />
+      <ellipse cx="165" cy="157" rx="4.5" ry="2.4" fill="#FF9EBB" opacity="0.72" />
+    </g>
+  </g>
+
+  <text x="605" y="187" text-anchor="middle" class="title-shadow">
+    freezedriedgummyworm
+  </text>
+  <text x="600" y="182" text-anchor="middle" class="title">
+    freezedriedgummyworm
+  </text>
+  <text x="600" y="182" text-anchor="middle" class="title-gloss">
+    freezedriedgummyworm
+  </text>
+</svg>
+```
